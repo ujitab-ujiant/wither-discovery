@@ -1,0 +1,25 @@
+[
+  {
+    "site_id": "site-001",
+    "domain": " toko.example.test ",
+    "document_root": "/www/wwwroot/toko",
+    "runtime": "php",
+    "php_version": "8.3",
+    "enabled": true
+  },
+  {
+    "site_id": "site-002",
+    "domain": "api.example.test",
+    "document_root": "/www/wwwroot/api",
+    "runtime": "node",
+    "node_version": "22",
+    "enabled": true
+  },
+  {
+    "site_id": "site-003",
+    "domain": "blog.example.test",
+    "document_root": "/www/wwwroot/blog",
+    "runtime": "static",
+    "enabled": true
+  }
+]

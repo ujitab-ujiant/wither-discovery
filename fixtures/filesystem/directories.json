@@ -1,0 +1,44 @@
+[
+  {
+    "domain": "toko.example.test",
+    "document_root": "/www/wwwroot/toko",
+    "exists": true,
+    "files": [
+      "artisan",
+      "composer.json",
+      "public/index.php"
+    ]
+  },
+  {
+    "domain": "api.example.test",
+    "document_root": "/www/wwwroot/api",
+    "exists": true,
+    "files": [
+      "package.json",
+      "server.js"
+    ]
+  },
+  {
+    "domain": "blog.example.test",
+    "document_root": "/www/wwwroot/blog",
+    "exists": true,
+    "files": [
+      "index.html"
+    ]
+  },
+  {
+    "domain": "python.example.test",
+    "document_root": "/www/wwwroot/python",
+    "exists": true,
+    "files": [
+      "requirements.txt",
+      "main.py"
+    ]
+  },
+  {
+    "domain": "missing.example.test",
+    "document_root": "/www/wwwroot/missing",
+    "exists": false,
+    "files": []
+  }
+]

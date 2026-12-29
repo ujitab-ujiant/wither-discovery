@@ -1,0 +1,33 @@
+[
+  {
+    "domain": "toko.example.test",
+    "checks": [
+      {
+        "type": "sensitive_file_exposure",
+        "file": ".env",
+        "exposed": true
+      },
+      {
+        "type": "file_permission",
+        "target": "storage",
+        "mode": "0777",
+        "unsafe": true
+      }
+    ]
+  },
+  {
+    "domain": "api.example.test",
+    "checks": [
+      {
+        "type": "web_configuration",
+        "setting": "directory_listing",
+        "enabled": true,
+        "risky": true
+      }
+    ]
+  },
+  {
+    "domain": "blog.example.test",
+    "checks": []
+  }
+]

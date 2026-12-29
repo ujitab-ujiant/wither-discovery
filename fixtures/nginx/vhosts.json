@@ -1,0 +1,23 @@
+[
+  {
+    "vhost_id": "vhost-001",
+    "domain": "toko.example.test",
+    "document_root": "/www/wwwroot/toko",
+    "config_file": "/www/server/panel/vhost/nginx/toko.conf",
+    "enabled": true
+  },
+  {
+    "vhost_id": "vhost-002",
+    "domain": "api.example.test",
+    "document_root": "/www/wwwroot/api",
+    "config_file": "/www/server/panel/vhost/nginx/api.conf",
+    "enabled": true
+  },
+  {
+    "vhost_id": "vhost-003",
+    "domain": "unknown.example.test",
+    "document_root": "/www/wwwroot/unknown",
+    "config_file": "/www/server/panel/vhost/nginx/unknown.conf",
+    "enabled": true
+  }
+]
